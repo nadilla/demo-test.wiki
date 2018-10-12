@@ -12,7 +12,7 @@ Jelas, minum kopi tidak akan sepenuhnya menghilangkan kemungkinan Anda mendapatk
 Sebuah studi oleh National Institute of Health menemukan bahwa asupan kopi yang lebih tinggi dikaitkan dengan sedikit penurunan risiko jenis kanker kulit tertentu yang disebut melanoma.
 Jika Anda khawatir tentang risiko kanker kulit, coba tambahkan beberapa cangkir kopi ke dalam diet Anda untuk membantu menurunkan risiko Anda. Dan jangan lupakan SPF Anda saat Anda melakukannya!
 
-**4. Kafein Dapat Membantu Melindungi Anda Dari Demensia dan penyakit Alzheimer's **
+**4. Kafein Dapat Membantu Melindungi Anda Dari Demensia dan penyakit Alzheimer's**
 Alzheimer's Disease (AD) adalah jenis penyakit yang menyebabkan masalah dengan ingatan, pemikiran, dan perilaku Anda. Gejalanya biasanya berkembang perlahan dan memburuk dari waktu ke waktu, menjadi cukup berat untuk akhirnya mengganggu tugas sehari-hari. Jika Anda pernah mengenal seseorang dengan AD atau demensia, Anda tahu betapa dahsyatnya kondisi ini, bukan hanya pada penderitanya tetapi juga bagi orang-orang di sekitarnya.
 Penelitian telah menemukan bahwa meminum 3-5 cangkir per hari ketika anda di usia paruh baya dikaitkan dengan penurunan risiko Alzheimer dan demensia sekitar 65% pada tahun-tahun berikutnya.
 Apakah Anda mengerti ?? Penurunan 65% dalam peluang Anda mengembangkan demensia dengan meminum 3-5 cangkir kopi sehari! Itu adalah salah satu argumen yang paling menarik yang meminum kopi setiap hari yang bahkan saya dengar, terutama jika Anda berusia 40-an dan 50-an.
